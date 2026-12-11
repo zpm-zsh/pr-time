@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-time",
+  "name": "Time",
+  "description": "Current time, rendered by the prompt itself without running any command.",
+  "target": "segment",
+  "variable": "pr_time",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ],
+    "commands": []
+  },
+  "settings": {
+    "PR_TIME_FORMAT": {
+      "type": "string",
+      "default": "%D{%H:%M:%S}",
+      "description": "Prompt escape for the time, e.g. %D{%H:%M} (strftime inside %D{...})."
+    }
+  },
+  "variants": [
+    {
+      "id": "time",
+      "description": "Current time in a quiet colour.",
+      "sample": [
+        {
+          "text": "12:34:56",
+          "style": [
+            "base2"
+          ]
+        }
+      ]
+    }
+  ]
+}
