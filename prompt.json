@@ -4,6 +4,7 @@
   "name": "Time",
   "description": "Current time, rendered by the prompt itself without running any command.",
   "target": "segment",
+  "side": "right",
   "variable": "pr_time",
   "async": true,
   "requires": {
